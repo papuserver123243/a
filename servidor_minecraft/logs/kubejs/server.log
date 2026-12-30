@@ -1,0 +1,79 @@
+[23:38:24] [INIT] KubeJS 2001.6.5-build.26; MC 2001 forge
+[23:38:24] [INIT] Loaded plugins:
+[23:38:24] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[23:38:24] [INIT] - com.tacz.guns.compat.kubejs.TimelessKubeJSPlugin
+[23:38:24] [INIT] - net.threetag.palladium.compat.kubejs.PalladiumKubeJSPlugin
+[23:38:24] [INFO] example.js#5: Hello, World! (Loaded server scripts)
+[23:38:24] [INFO] Loaded script server_scripts:example.js in 0.001 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/01_localization.js in 0.002 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/10_tps_resync_command.js in 0.002 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/00_scoreboards_bootstrap.js in 0.002 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/00_slot_registry_bootstrap.js#4: Loaded Java class 'com.edgerunner.cyberware.CyberwareScriptBridge'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/00_slot_registry_bootstrap.js#77: [Cyberpunk/Cyberware] Slot registry bootstrap loaded (os, arms, face, circulatory, extra).
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/00_slot_registry_bootstrap.js in 0.036 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/10_os_slot_registry.js in 0.011 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/21_mantis_arms_slot_registry.js in 0.001 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/20_arms_slot_registry.js in 0.001 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/30_face_slot_registry.js in 0.002 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/40_circulatory_slot_registry.js in 0.0 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/slots/50_extra_slot_registry.js in 0.0 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/sandevistan/00_sandevistan_config.js in 0.002 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/sandevistan/01_sandevistan_helpers.js in 0.006 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/sandevistan/02_sandevistan_builders.js in 0.012 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/sandevistan/edgerunner_extras_apogee.js#4: Loaded Java class 'com.edgerunner.extras.Options'
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/sandevistan/edgerunner_extras_apogee.js in 0.008 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/sandevistan/sandevistan_variants.js in 0.015 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/berserk/berserk_variants.js in 0.007 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_capacity.js#6: Loaded Java class 'com.edgerunner.cyberware.CyberwareCapacityService'
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_capacity.js in 0.003 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/skeleton_cyberware.js in 0.011 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/ripperdoc_butcher_bridge.js#4: [Cyberpunk] Loaded ripperdoc_butcher_bridge.js
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/ripperdoc_butcher_bridge.js#26: Loaded Java class 'net.minecraft.network.chat.Component'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/ripperdoc_butcher_bridge.js#27: Loaded Java class 'com.edgerunner.content.ripperdoc.RipperdocSessionService'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/ripperdoc_butcher_bridge.js#28: Loaded Java class 'com.edgerunner.cyberware.SkeletonCyberwareRuntime'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/ripperdoc_butcher_bridge.js#29: Loaded Java class 'com.edgerunner.cyberware.CyberwareSyncService'
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/ripperdoc_butcher_bridge.js in 0.022 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/reinforced_tendons.js in 0.002 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/mantis_blades.js in 0.003 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/inmunosupresores.js in 0.001 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/gorilla_arms.js in 0.006 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/fortified_ankles.js in 0.001 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/face_optics.js in 0.005 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/blood_pump.js in 0.005 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/axolotl.js in 0.002 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/support_cyberware.js#3: Loaded Java class 'com.edgerunner.cyberware.SupportCyberwareCatalog'
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/support_cyberware.js in 0.017 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/reinforced_tendons_runtime.js#17: Loaded Java class 'net.threetag.palladium.power.SuperpowerUtil'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/reinforced_tendons_runtime.js#18: Loaded Java class 'net.minecraft.resources.ResourceLocation'
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/reinforced_tendons_runtime.js in 0.005 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/fortified_ankles_runtime.js in 0.009 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/support_cyberware_guide.js in 0.0 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/gorilla_arms_config.js in 0.0 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/fortified_ankles_conflict_guard.js in 0.0 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#9: Loaded Java class 'net.minecraft.world.effect.MobEffects'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#10: Loaded Java class 'net.minecraft.world.effect.MobEffectInstance'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#11: Loaded Java class 'net.minecraft.world.entity.ai.attributes.Attributes'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#12: Loaded Java class 'net.minecraft.world.entity.ai.attributes.AttributeModifier'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#13: Loaded Java class 'java.util.UUID'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#15: Loaded Java class 'virtuoel.pehkui.api.ScaleTypes'
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js in 0.017 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_power_variant.js#5: Loaded Java class 'net.threetag.palladium.power.PowerManager'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_power_variant.js#7: Loaded Java class 'net.minecraft.server.level.ServerPlayer'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_power_variant.js#8: Loaded Java class 'com.edgerunner.cyberware.CyberwareSavedDataHydrator'
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_power_variant.js#10: Loaded Java class 'com.edgerunner.face.FaceOpticsPointerBridge'
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_power_variant.js in 0.023 s
+[23:38:24] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_pointer_cooldowns.js#7: Loaded Java class 'com.edgerunner.cyberpsychosis.BloodPumpChargeRuntime'
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/cyberware_pointer_cooldowns.js in 0.023 s
+[23:38:24] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/cyberware/gorilla_arms_tiers_runtime.js in 0.007 s
+[23:38:24] [INFO] Loaded 38/38 KubeJS server scripts in 0.306 s with 0 errors and 0 warnings
+[23:38:24] [INFO] Scripts loaded
+[23:38:35] [INFO] Server resource reload complete!
+[23:39:40] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/fortified_ankles_runtime.js#59: Loaded Java class 'com.edgerunner.compat.parcool.ParCoolScriptBridge'
+[23:46:23] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=4 maxHP=55 pehkuiBase=1.600000023841858
+[23:49:21] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=0 maxHP=20 pehkuiBase=1
+[23:51:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=4 maxHP=55 pehkuiBase=1.600000023841858
+[23:52:32] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=5 maxHP=70 pehkuiBase=1.7999999523162842
+[23:52:36] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=0 maxHP=20 pehkuiBase=1
+[00:18:32] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=0 maxHP=20 pehkuiBase=1
+[00:18:33] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=4 maxHP=55 pehkuiBase=1.600000023841858
+[00:18:38] [INFO] addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=0 maxHP=20 pehkuiBase=1

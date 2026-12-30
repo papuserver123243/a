@@ -1,0 +1,29 @@
+[30Dec2026 00:00:00.159] [iron431-patreon-service/INFO] [io.redspace.ironslib.IronsLib/]: Loaded 305
+[30Dec2026 00:00:36.155] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Waffle moved wrongly!
+[30Dec2026 00:00:36.505] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Waffle moved wrongly!
+[30Dec2026 00:00:49.005] [Server thread/WARN] [lrtactical/]: Force resetting melee sync for player Waffle: received a melee attack request with mismatched action count
+[30Dec2026 00:01:15.608] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Waffle moved wrongly!
+[30Dec2026 00:04:46.830] [Server thread/WARN] [lrtactical/]: Force resetting melee sync for player Waffle: received a melee attack request with mismatched action count
+[30Dec2026 00:04:51.639] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Made Tmarsi219 a server operator
+[30Dec2026 00:05:17.865] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Tmarsi219: Gave backpack to Tmarsi219]
+[30Dec2026 00:05:53.170] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Waffle moved wrongly!
+[30Dec2026 00:07:14.058] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Tmarsi219: Gave backpack to Tmarsi219]
+[30Dec2026 00:07:21.058] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Tmarsi219: Set own game mode to Creative Mode]
+[30Dec2026 00:07:25.153] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Tmarsi219: Set own game mode to Survival Mode]
+[30Dec2026 00:07:28.912] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Tmarsi219: Made Tmarsi219 no longer a server operator]
+[30Dec2026 00:08:47.904] [Server thread/WARN] [lrtactical/]: Force resetting melee sync for player Waffle: received a melee attack request with mismatched action count
+[30Dec2026 00:09:33.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Unknown item 'minecraft:slime'
+[30Dec2026 00:09:33.023] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ...Tmarsi219 minecraft:slime 1<--[HERE]
+[30Dec2026 00:09:59.607] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Gave 1 [Slimeball] to Tmarsi219
+[30Dec2026 00:10:18.166] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Waffle moved wrongly!
+[30Dec2026 00:10:30.461] [iron431-patreon-service/ERROR] [io.redspace.ironslib.IronsLib/]: Failed to handle Data response: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+[30Dec2026 00:10:49.407] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Waffle moved wrongly!
+[30Dec2026 00:17:00.159] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Unknown item 'miencraft:diamond'
+[30Dec2026 00:17:00.183] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ...Tmarsi219 miencraft:diamond 5<--[HERE]
+[30Dec2026 00:18:32.835] [Server thread/INFO] [KubeJS Server/]: addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=0 maxHP=20 pehkuiBase=1
+[30Dec2026 00:18:33.339] [Server thread/INFO] [KubeJS Server/]: addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=4 maxHP=55 pehkuiBase=1.600000023841858
+[30Dec2026 00:18:38.836] [Server thread/INFO] [KubeJS Server/]: addonpack_project_edgerunner:kubejs_scripts/cyberware/edgerunner_expansion.js#184: [Edgerunner Expansion] muscles tier=0 maxHP=20 pehkuiBase=1
+[30Dec2026 00:18:40.243] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Gave 5 [Diamond] to Tmarsi219
+[30Dec2026 00:20:17.707] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Waffle has made the advancement [Planting the Past]
+[30Dec2026 00:20:46.443] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Gave 120 [Gold Ingot] to Tmarsi219
+[30Dec2026 00:21:07.694] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Gave 200 [Iron Ingot] to Tmarsi219

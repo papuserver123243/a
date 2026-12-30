@@ -1,0 +1,35 @@
+[23:38:14] [INIT] KubeJS 2001.6.5-build.26; MC 2001 forge
+[23:38:14] [INIT] Loaded plugins:
+[23:38:14] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[23:38:14] [INIT] - com.tacz.guns.compat.kubejs.TimelessKubeJSPlugin
+[23:38:14] [INIT] - net.threetag.palladium.compat.kubejs.PalladiumKubeJSPlugin
+[23:38:14] [INFO] example.js#5: Hello, World! (Loaded startup scripts)
+[23:38:14] [INFO] Loaded script startup_scripts:example.js in 0.041 s
+[23:38:14] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/sandevistan/sandevistan_variants.js in 0.006 s
+[23:38:14] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/sandevistan/sandevistan_toggle_ability.js#3: Loaded Java class 'com.edgerunner.sandevistan.SandevistanController'
+[23:38:14] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/sandevistan/sandevistan_toggle_ability.js in 0.027 s
+[23:38:14] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/reinforced_tendons_ability.js in 0.022 s
+[23:38:14] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/mantis_blades_ability.js#3: Loaded Java class 'com.edgerunner.mantis.MantisBladesRuntime'
+[23:38:14] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/mantis_blades_ability.js in 0.004 s
+[23:38:14] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/inmunosupresor_inject_ability.js#3: Loaded Java class 'com.edgerunner.cyberpsychosis.CyberpsychosisRuntime'
+[23:38:14] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/inmunosupresor_inject_ability.js#4: Loaded Java class 'com.edgerunner.content.ripperdoc.SuppressorSlotService'
+[23:38:14] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/inmunosupresor_inject_ability.js#5: Loaded Java class 'net.minecraft.world.effect.MobEffectInstance'
+[23:38:14] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/inmunosupresor_inject_ability.js#6: Loaded Java class 'net.minecraft.resources.ResourceLocation'
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/inmunosupresor_inject_ability.js#7: Loaded Java class 'net.minecraft.server.level.ServerPlayer'
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/inmunosupresor_inject_ability.js#8: Loaded Java class 'net.threetag.palladium.power.SuperpowerUtil'
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/inmunosupresor_inject_ability.js#9: Loaded Java class 'net.minecraftforge.registries.ForgeRegistries'
+[23:38:15] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/inmunosupresor_inject_ability.js in 0.087 s
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/gorilla_arms_ability.js#3: Loaded Java class 'com.edgerunner.gorilla.GorillaArmsRuntime'
+[23:38:15] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/gorilla_arms_ability.js in 0.009 s
+[23:38:15] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/fortified_ankles_ability.js in 0.002 s
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/cyberware_hub.js#3: Loaded Java class 'net.threetag.palladium.power.PowerManager'
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/cyberware_hub.js#5: Loaded Java class 'com.edgerunner.cyberpsychosis.BloodPumpChargeRuntime'
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/cyberware_hub.js#9: Loaded Java class 'com.edgerunner.util.CyberwareDataUtil'
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/cyberware_hub.js#10: Loaded Java class 'com.edgerunner.face.FaceOpticsPointerBridge'
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/cyberware_hub.js#11: Loaded Java class 'com.edgerunner.cyberware.CyberwareSavedDataHydrator'
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/cyberware_hub.js#12: Loaded Java class 'com.edgerunner.cyberware.CyberwareScriptBridge'
+[23:38:15] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/cyberware_hub.js in 0.052 s
+[23:38:15] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/berserk/berserk_ability.js#2: Loaded Java class 'com.edgerunner.berserk.BerserkRuntime'
+[23:38:15] [INFO] Loaded script addonpack_project_edgerunner:kubejs_scripts/startup_scripts/berserk/berserk_ability.js in 0.004 s
+[23:38:15] [INFO] Loaded 10/10 KubeJS startup scripts in 0.513 s with 0 errors and 0 warnings
+[23:42:03] [INFO] addonpack_project_edgerunner:kubejs_scripts/startup_scripts/reinforced_tendons_ability.js#31: Loaded Java class 'com.edgerunner.compat.parcool.ParCoolScriptBridge'
